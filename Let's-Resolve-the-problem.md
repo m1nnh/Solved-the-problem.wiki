@@ -1,4 +1,6 @@
 
-### DFS/BFS
+### BOJ
 - [BOJ-10026](https://www.acmicpc.net/problem/10026)
 - [BOJ-2206](https://www.acmicpc.net/problem/2206)
+- [BOJ-18870](https://www.acmicpc.net/problem/18870)
+- [BOJ-11286](https://www.acmicpc.net/problem/11286)
