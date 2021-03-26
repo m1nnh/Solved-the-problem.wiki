@@ -4,3 +4,4 @@
 - [BOJ-2206](https://www.acmicpc.net/problem/2206)
 - [BOJ-18870](https://www.acmicpc.net/problem/18870)
 - [BOJ-11286](https://www.acmicpc.net/problem/11286)
+- [BOJ-1016](https://www.acmicpc.net/problem/1016)
