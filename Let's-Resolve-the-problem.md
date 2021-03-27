@@ -6,3 +6,4 @@
 - [BOJ-11286](https://www.acmicpc.net/problem/11286)
 - [BOJ-1016](https://www.acmicpc.net/problem/1016)
 - [BOJ-1043](https://www.acmicpc.net/problem/1043)
+- [BOJ-1149](https://www.acmicpc.net/problem/1149)
